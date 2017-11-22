@@ -5,3 +5,7 @@ Welcome to the BeadsKnot wiki!
 [[data_extract]]
 
 [[Beads]]
+
+[[data_graph]]
+
+[[]]
