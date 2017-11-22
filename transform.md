@@ -13,11 +13,13 @@
 # メソッド
 
 ## void spring_setup() 
+ばねモデルの初期化
 
 ## void spring() 
+ばねモデルで点を動かす（メイン）
 
 ## void calc_spring(int i, int j, float l) 
-ばねモデル
+ばねモデルのサブルーチン
   
 
   
