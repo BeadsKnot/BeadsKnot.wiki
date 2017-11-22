@@ -1,11 +1,11 @@
-クラス名
+# クラス名
 data_extract
 
-メンバー
-PImage image;//Ka
-ArrayList<Nbh> nbhs;//Ka
-ArrayList<Beads> points;//Ka
- transform tf;//Ka
+# メンバー
+> PImage image;//Ka
+> ArrayList<Nbh> nbhs;//Ka
+> ArrayList<Beads> points;//Ka
+>  transform tf;//Ka
 
  
 
