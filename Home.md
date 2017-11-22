@@ -8,4 +8,4 @@ Welcome to the BeadsKnot wiki!
 
 [[data_graph]]
 
-[[]]
+[[drawOption]]
