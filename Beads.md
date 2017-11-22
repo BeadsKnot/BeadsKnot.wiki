@@ -1,7 +1,7 @@
-クラス名
+# クラス名
 Beads
 
-メンバー
+# メンバー
   float x,y;
   int c;
   int n1;
@@ -11,8 +11,8 @@ Beads
   boolean Joint;
 
 
-コンストラクタ
- Beads(float _x, float _y) ;
+#コンストラクタ
+## Beads(float _x, float _y) ;
 (_x，_y) : は画面上での座標
 
-メソッド
+#メソッド
