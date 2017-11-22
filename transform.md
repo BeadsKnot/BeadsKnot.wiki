@@ -8,7 +8,7 @@
  data_extract de;
 
 # コンストラクタ
- transform(data_extract _de)
+ transform([[data_extract]] _de)
 
 # メソッド
 
