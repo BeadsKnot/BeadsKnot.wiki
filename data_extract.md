@@ -4,9 +4,9 @@ data_extract
 # メンバー
 > PImage image;
 
-> ArrayList\<Nbh\> nbhs;
+> ArrayList\<[[Nbh]]\> nbhs;
 
-> ArrayList<Beads> points;
+> ArrayList\<[[Beads]]\> points;
 
 >  transform tf;
 
