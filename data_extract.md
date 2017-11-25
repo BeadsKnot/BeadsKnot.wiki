@@ -8,7 +8,7 @@ data_extract
 
  ArrayList\<[[Beads]]\> points; // 画像から得られた「ビーズ点」
 
- transform tf; // ばねモデル
+[[transform]] tf; // ばねモデル
 
 # コンストラクタ
 data_extract(int _h, int _w, PImage _img); 
@@ -21,16 +21,16 @@ data_extract(int _h, int _w, PImage _img);
 # メソッド
 ## int addToNbhs(int nn, int mm)
 
-線を追加する
+線をNbhに追加する
 
 ## int addToPoints(int u, int v) 
-点を追加する
+点をPointsに追加する
 
 ## int connected(int nn, int mm) 
-線がつながっているか
+Points[nn]とPoints[mm]をつなぐ線があるならばその番号を返す
 
 ## void copy_area(int x, int y) 
-正方形を用いて線を抽出する
+(x,y)を左上として、サイズが()であるような正方形に制限して線を抽出する
 
 ## void countNbhs() 
 線を数える
