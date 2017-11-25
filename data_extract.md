@@ -2,22 +2,21 @@
 data_extract
 
 # メンバー
-> PImage image;
+ PImage image;// サイズに合わせて拡大した元画像
 
-> ArrayList\<[[Nbh]]\> nbhs;
+ ArrayList\<[[Nbh]]\> nbhs;// 画像から得られた「点の隣接関係」 
 
-> ArrayList\<[[Beads]]\> points;
+ ArrayList\<[[Beads]]\> points; // 画像から得られた「ビーズ点」
 
->  transform tf;
+ transform tf; // ばねモデル
 
 # コンストラクタ
 data_extract(int _h, int _w, PImage _img); 
 
-> (_h，_w) : は画面のサイズ（画像のサイズではない）
+ (_h，_w) //画面のサイズ（画像のサイズではない）
 
-> _img は対象となる画像ファイル
+ _img //　対象となる画像ファイル
 
->  tf=new transform(this);
   
 # メソッド
 ## int addToNbhs(int nn, int mm)
