@@ -14,4 +14,15 @@
 
   boolean drawNodeAndEdge;//data_beads の [[Beads]]と[[Nbh]]を表示するならtrue
 
+# メソッド
+## drawOption() 
+// コンストラクタ
+
+## void setAllOptionFalse()
+// すべてのオプションをfalseにする
+
+## void changeDrawOption(int i) 
+// i番目のオプションをtrueにする
+
+
 
