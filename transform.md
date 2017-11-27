@@ -1,4 +1,5 @@
-# クラス　transofrm
+# クラス
+transofrm
 
 # メンバー
  float []dx;
