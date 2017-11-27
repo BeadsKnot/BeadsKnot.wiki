@@ -15,4 +15,4 @@ Beads
 ## Beads(float _x, float _y) ;
 (_x，_y) : は画面上での座標
 
-#メソッド
+# メソッド
