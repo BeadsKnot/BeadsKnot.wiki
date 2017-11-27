@@ -1,13 +1,13 @@
-%% クラス名
+% クラス名
 data_graph
 
-%% メンバー
+% メンバー
 ArrayList<Node> nodes;
 ArrayList<Edge> edges;
 
-%% コンストラクタ
+% コンストラクタ
 data_graph(ArrayLIst<Beads> _points);
 _points : はビーズのポイント列のデータ．ジョイントなどのデータも整備されている前提とする．
 
-%% メソッド
+% メソッド
 
