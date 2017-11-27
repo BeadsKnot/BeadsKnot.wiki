@@ -13,6 +13,8 @@
   boolean drawNodeAndEdge;//[[data_graph]] の [[Node]]と[[Edge]]を表示するならtrue
 
   boolean drawNodeAndEdge;//data_beads の [[Beads]]と[[Nbh]]を表示するならtrue
+# コンストラクタ
+drawOption()
 
 # メソッド
 ## drawOption() 
