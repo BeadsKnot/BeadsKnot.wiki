@@ -8,6 +8,8 @@ Welcome to the BeadsKnot wiki!
 
 [[data_graph]]
 
+[[beads_graph]]
+
 [[Beads]]
 
 [[Nbh]]
