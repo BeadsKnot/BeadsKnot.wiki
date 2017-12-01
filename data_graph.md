@@ -2,9 +2,9 @@
 data_graph
 
 # メンバー
-ArrayList<Node> nodes;
+ArrayList\<[[Node]]\> nodes;
 
-ArrayList<Edge> edges;
+ArrayList\<[[Edge]]\> edges;
 
 # コンストラクタ
 ## data_graph(ArrayLIst<Beads> _points);
