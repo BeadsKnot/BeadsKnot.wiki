@@ -3,6 +3,7 @@ data_graph
 
 # メンバー
 ArrayList<Node> nodes;
+
 ArrayList<Edge> edges;
 
 # コンストラクタ
