@@ -17,3 +17,4 @@ Beads
 
 # メソッド
 ## getTheta(ArrayList<Beads> points);
+pointsを引数としてアークタンジェントの値を返す
