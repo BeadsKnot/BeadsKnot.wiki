@@ -16,3 +16,4 @@ Beads
 (_x，_y) : は画面上での座標
 
 # メソッド
+## getTheta(ArrayList<Beads> points);
