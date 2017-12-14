@@ -9,6 +9,7 @@ Beads
   int u1;
   int u2;
   boolean Joint;
+  boolean midJoint;
 
 
 # コンストラクタ
