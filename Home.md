@@ -22,3 +22,5 @@ Welcome to the BeadsKnot wiki!
 
 [[drawOption]]
 
+[[Binarization]]
+
