@@ -1,20 +1,20 @@
 # クラス名
 Binarization
 
-# メンバー
+## メンバー
  data_extract de;//上位のdata_extract
 
  int threshold;
 
 
-# コンストラクタ
-## Binarization(data_extract _de) ;
+## コンストラクタ
+### Binarization(data_extract _de) ;
 de = _de;
 
 threshold = 150;
 
-# メソッド
-## void getBinarized(PImage image)
+## メソッド
+### void getBinarized(PImage image)
 二値化をする関数
 
 ### int getThreshold(PImage image)
