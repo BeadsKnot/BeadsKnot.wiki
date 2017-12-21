@@ -1,7 +1,7 @@
 # クラス名
 Beads
 
-# メンバー
+## メンバー
   float x,y;
 
   int c;
@@ -19,7 +19,7 @@ Beads
   boolean midJoint;//未実装
 
 
-# コンストラクタ
-## Beads(float _x, float _y) ;
+## コンストラクタ
+### Beads(float _x, float _y) ;
 (_x，_y) : は画面上での座標
 
