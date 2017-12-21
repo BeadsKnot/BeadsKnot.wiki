@@ -31,7 +31,7 @@ int cancel_loop_phase=0;
 ## コンストラクタ
 ### Thinning(data_extract _de)
 
-##メソッド
+## メソッド
 ### boolean getThinningExtraction()
 ### void get_edge_data_thinning()
 ### boolean do_thinning()
