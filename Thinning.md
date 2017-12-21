@@ -1,7 +1,7 @@
-#クラス名
+# クラス名
 Thinning
 
-##メンバ
+## メンバ
 data_extract DE;
 
 int w,h;
