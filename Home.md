@@ -2,7 +2,19 @@ Welcome to the BeadsKnot wiki!
 
 クラスライブラリ
 
-[[main file]]
+[[Beads]]
+
+[[BeadsKnot]]
+
+[[Binarization]]
+
+[[Edge]]
+
+[[Node]]
+
+[[Square]]
+
+[[Thinning]]
 
 [[data_extract]]
 
@@ -10,17 +22,14 @@ Welcome to the BeadsKnot wiki!
 
 [[beads_graph]]
 
-[[Beads]]
+[[display]]
+
+[[drawOption]]
 
 [[Nbh]]
-
-[[Edge]]
-
-[[Node]]
 
 [[transform]]
 
 [[drawOption]]
 
-[[Binarization]]
 
