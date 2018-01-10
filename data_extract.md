@@ -56,6 +56,7 @@ data_extract
   
 ## メソッド
 ### void make_data_extraction(PImage image) 
+イメージデータの解析
 
 ###  int addToNbhs(int nn, int mm)
 線をNbhに追加する
