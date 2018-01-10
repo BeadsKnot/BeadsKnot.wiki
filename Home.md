@@ -24,8 +24,6 @@ Welcome to the BeadsKnot wiki!
 
 [[display]]
 
-[[drawOption]]
-
 [[Nbh]]
 
 [[transform]]
