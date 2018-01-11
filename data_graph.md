@@ -26,26 +26,35 @@ data_graphのデータを整える。
 
 _points : はビーズのポイント列のデータ．ジョイントなどのデータも整備されている前提とする．
 
-### void JointOrientation(引数はなし);
+### void JointOrientation();
+Jointの向きによって名前をつける
 
-### void add_half_point_Joint(引数はなし);
+### void add_half_point_Joint();
+動かすことができるようにするためにJointとJointの間にhalf_Jointを加える
 
 ### int findtrueJointInPoints(int j,int c);
+再帰でhalf_JointではなくJointを返す
 
 ### int findNeighborJointInPoints(int j,int c);
+再帰でJointの隣の点を返す
 
 ### private int countNeighborJointInPoints(int j,int c,int count)
+再帰でJointのお隣の点の番号を返す
 
 ### int get_half_position(int j,int c,int count)
+再帰でJointとJointの間の中間の点の番号を返す
 
 ### void getNodes()
+Nodeの数を数える
 
 ### private void testFindNextJoint()
 //デバック
 
 ### int findJointInPoints(int j,int c) 
+Jointを探す
 
 ### int findk(Beads joint, int j)
+腕の数を返す
 
 ### int getNodesFromPoint(int p)
 
