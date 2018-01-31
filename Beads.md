@@ -2,7 +2,7 @@
 Beads
 
 ## メンバー
-半角スペース  float x,y;
+  float x,y;
 
   int c;
 
